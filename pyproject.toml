@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entrance-pipeline"
+version = "0.1.0"
+description = "Spatial data pipeline that tracks changes to NYC subway entrances from MTA open data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "geopandas>=0.14",
+    "shapely>=2.0",
+    "pyproj>=3.6",
+    "pyarrow>=14",
+    "scipy>=1.11",
+    "duckdb>=1.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+snowflake = ["snowflake-connector-python[pandas]>=3.6"]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[project.scripts]
+entrance-pipeline = "entrance_pipeline.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

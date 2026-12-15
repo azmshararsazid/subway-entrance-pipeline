@@ -1,0 +1,26 @@
+Division,Line,Borough,Stop Name,Complex ID,Constituent Station Name,Station ID,GTFS Stop ID,Daytime Routes,Entrance Type,Entry Allowed,Exit Allowed,Entrance Latitude,Entrance Longitude
+IRT,Demo Line,M,Times Sq-42 St,611,Times Sq-42 St,9001,D9001,1 2 3 7 N Q R W S,Stair,YES,YES,40.7561,-73.9869
+IRT,Demo Line,M,Times Sq-42 St,611,Times Sq-42 St,9001,D9001,1 2 3 7 N Q R W S,Stair,YES,YES,40.7554,-73.9866
+IRT,Demo Line,M,Times Sq-42 St,611,Times Sq-42 St,9001,D9001,1 2 3 7 N Q R W S,Elevator,YES,YES,40.75623,-73.9875
+IRT,Demo Line,M,34 St-Herald Sq,607,34 St-Herald Sq,9002,D9002,B D F M N Q R W,Stair,YES,YES,40.75,-73.9877
+IRT,Demo Line,M,34 St-Herald Sq,607,34 St-Herald Sq,9002,D9002,B D F M N Q R W,Stair,YES,YES,40.7493,-73.9874
+IRT,Demo Line,M,34 St-Herald Sq,607,34 St-Herald Sq,9002,D9002,B D F M N Q R W,Elevator,YES,YES,40.7498,-73.9883
+IRT,Demo Line,M,14 St-Union Sq,602,14 St-Union Sq,9003,D9003,4 5 6 L N Q R W,Stair,YES,YES,40.7357,-73.9904
+IRT,Demo Line,M,14 St-Union Sq,602,14 St-Union Sq,9003,D9003,4 5 6 L N Q R W,Stair,YES,YES,40.735,-73.9901
+IRT,Demo Line,M,14 St-Union Sq,602,14 St-Union Sq,9003,D9003,4 5 6 L N Q R W,Elevator,NO,YES,40.7355,-73.991
+IRT,Demo Line,M,Fulton St,628,Fulton St,9004,D9004,2 3 4 5 A C J Z,Stair,YES,YES,40.7106,-74.0074
+IRT,Demo Line,M,Fulton St,628,Fulton St,9004,D9004,2 3 4 5 A C J Z,Stair,YES,YES,40.7099,-74.0071
+IRT,Demo Line,Bk,Atlantic Av-Barclays Ctr,617,Atlantic Av-Barclays Ctr,9005,D9005,2 3 4 5 B D N Q R,Stair,YES,YES,40.6845,-73.9774
+IRT,Demo Line,Bk,Atlantic Av-Barclays Ctr,617,Atlantic Av-Barclays Ctr,9005,D9005,2 3 4 5 B D N Q R,Stair,YES,YES,40.6838,-73.9771
+IRT,Demo Line,Bk,Atlantic Av-Barclays Ctr,617,Atlantic Av-Barclays Ctr,9005,D9005,2 3 4 5 B D N Q R,Elevator,YES,YES,40.684314,-73.978
+IRT,Demo Line,Q,Jackson Hts-Roosevelt Av,461,Jackson Hts-Roosevelt Av,9006,D9006,7 E F M R,Stair,YES,YES,40.747,-73.8912
+IRT,Demo Line,Q,Jackson Hts-Roosevelt Av,461,Jackson Hts-Roosevelt Av,9006,D9006,7 E F M R,Stair,YES,YES,40.7463,-73.8909
+IRT,Demo Line,Q,Jackson Hts-Roosevelt Av,461,Jackson Hts-Roosevelt Av,9006,D9006,7 E F M R,Elevator,YES,YES,40.7468,-73.8918
+IRT,Demo Line,Bx,149 St-Grand Concourse,604,149 St-Grand Concourse,9007,D9007,2 4 5,Stair,YES,YES,40.8187,-73.9271
+IRT,Demo Line,Bx,149 St-Grand Concourse,604,149 St-Grand Concourse,9007,D9007,2 4 5,Stair,YES,YES,40.818,-73.9268
+IRT,Demo Line,Bx,149 St-Grand Concourse,604,149 St-Grand Concourse,9007,D9007,2 4 5,Elevator,YES,YES,40.8185,-73.9277
+IRT,Demo Line,Q,Court Sq,278,Court Sq,9008,D9008,7 E G M,Stair,YES,YES,40.7475,-73.9454
+IRT,Demo Line,Q,Court Sq,278,Court Sq,9008,D9008,7 E G M,Stair,YES,YES,40.7468,-73.9451
+IRT,Demo Line,Q,Court Sq,278,Court Sq,9008,D9008,7 E G M,Elevator,YES,YES,40.7473,-73.946
+IRT,Demo Line,M,34 St-Herald Sq,607,34 St-Herald Sq,9002,D9002,B D F M N Q R W,Escalator,YES,YES,40.7489,-73.9885
+IRT,Demo Line,M,34 St-Herald Sq,607,34 St-Herald Sq,9002,D9002,B D F M N Q R W,Escalator,YES,YES,40.7357,-74.1724
